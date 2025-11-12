@@ -1,0 +1,149 @@
+.num-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 8vw;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.score h1 {
+    font-size: 60px;
+    line-height: 60px;
+    font-weight: 500;
+}
+.score p {
+    font-size: 20px;
+}
+
+.selector .numbers button{
+    font-size: 20px;
+    border: 1px solid black;
+    font-weight: 550;
+    height:5vw;
+    width: 5vw;
+    min-width: 30px;
+    min-height: 30px;
+}
+
+.selector .numbers button:hover {
+    background-color: black;
+    color: white;
+}
+
+.selector .numbers button:focus {
+    background-color: black;
+    color: white;
+}
+
+.selector .numbers {
+    display: flex;
+    gap: 3vw;
+}
+
+.selector {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.selector p {
+    align-self: flex-end;
+    font-weight: 600;
+}
+.dices  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.dices img {
+    width: 15vw;
+    min-width: 120px
+}
+
+.dices .opacity:hover{
+    opacity: 0.5;
+}
+
+.dices .opacity:active {
+    opacity: 0.5 !important
+}
+
+.dices p {
+    font-size: 20px;
+}
+
+.btn {
+    border: 1px solid black;
+    padding: 3px;
+    font-size: 18px;
+    min-width: 130px;
+    border-radius: 5px;
+    width: 15vw;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.first-btn:hover{
+   background-color: black;
+   color: white;
+}
+
+.rules {
+    background-color: #FBF1F1;
+    margin-top: 20px;
+    padding: 20px;
+    width: 60vw;
+    margin-bottom: 50px;
+}
+
+.rules h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.rules p {
+    font-size: 16px;
+}
+
+.second-btn {
+    background-color: black;
+    color: white;
+}
+.second-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.font-normal {
+    font-weight: 400 !important;
+}
+
+@media (max-width : 450px){
+    .num-container {
+        flex-direction: column;
+    }
+
+    .selector {
+        align-self: center;
+    }
+}
+
+.fa-arrow-left {
+    width: 52px;
+    height: 52px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    border-radius: 50%;
+    font-size: 30px;
+    align-content: center;
+
+}
+.fa-arrow-left:hover {
+    background-color: rgb(228, 228, 228);
+}
